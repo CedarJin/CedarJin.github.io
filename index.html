@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Yanshan Jin · Nutritional Biology</title>
-<meta name="description" content="Yanshan Jin, Ph.D. Candidate at UC Davis. Computational biology, multi-omics integration, machine learning, and AI-driven approaches to precision nutrition and medicine.">
+<meta name="description" content="Yanshan Jin, Ph.D. Candidate at UC Davis. Machine learning, multi-omics, computational biology, disease prediction, and biomarker discovery.">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -24,7 +24,7 @@
 <a href="https://scholar.google.com/citations?user=FGcRhS8AAAAJ&amp;hl=en">Google Scholar ↗</a>
 <a href="https://github.com/CedarJin">GitHub ↗</a>
 </div>
-<a class="download" href="YanshanJIN_CV.pdf?v=20261205" download="YanshanJIN_CV.pdf">Download CV <span>↓ PDF</span>
+<a class="download" href="YanshanJIN_CV.pdf?v=20261227" download="YanshanJIN_CV.pdf">Download CV <span>↓ PDF</span>
 </a>
 <nav aria-label="Page sections">
 <a href="#education">Education</a>
@@ -39,8 +39,8 @@
 <header class="intro">
 <p class="eyebrow">Research & academic profile</p>
 <p class="lead">Computational biology<br>and precision health</p>
-<p>I am a Ph.D. candidate in Nutritional Biology at the University of California, Davis, with research experience in computational biology, multi-omics data integration, machine learning, and AI-assisted data processing.</p>
-<p>My research focuses on developing and applying computational methods to analyze complex biological and clinical data. I am particularly interested in leveraging AI and multimodal data integration to understand disease mechanisms, discover clinically relevant biomarkers, and characterize individual variability in intervention responses, with the broader goal of advancing precision nutrition and medicine.</p>
+<p>I am a Ph.D. candidate in Nutritional Biology at the University of California, Davis, applying machine learning to multi-omics and clinical data for disease prediction and biomarker discovery.</p>
+<p>My research spans protein language model (ESM-2) embeddings of 5,409 microbial proteins, homology search across 9,600+ gut metagenomes, and classifiers rigorously validated using nested cross-validation, study-held-out testing, and permutation tests in up to 5,243 individuals. I also bring translational experience from co-designing a randomized controlled trial, identifying participants through electronic medical records, and studying a nonhuman primate disease model. I am a co-author of an accepted Nature paper.</p>
 </header>
 <section id="education">
 <h2>Education</h2>
@@ -57,11 +57,11 @@
 <section id="skills">
 <h2>Technical Skills</h2>
 <ul>
-<li><strong>Programming and Scientific Computing:</strong> R, Python, Linux, HPC, Snakemake, GitHub, ShinyApp</li>
-<li><strong>Machine Learning &amp; Computational modeling:</strong> Supervised learning, feature selection, biomarker discovery, LLM-based data extraction, transformer embeddings, constraint-based optimization</li>
-<li><strong>Bioinformatics and Multi-omics:</strong> Metagenomics, metatranscriptomics, transcriptomics, metabolomics, glycomics, and NMR lipidomics, multi-omic integration</li>
-<li><strong>Statistics &amp; Data Analysis:</strong> Regression modeling, longitudinal data analysis, differential abundance analysis, multivariate analysis, statistical power analysis, data visualization</li>
-<li><strong>Research methods:</strong> Clinical trial design, study coordination, dietary and clinical data collection, manuscript and proposal writing, undergraduate mentorship.</li>
+<li><strong>Machine Learning &amp; AI:</strong> PyTorch, scikit-learn, Hugging Face Transformers, protein language models (ESM-2), LLM-based information extraction (prompt engineering, structured output), Random Forest, Gradient Boosting, SVM, Boruta feature selection, model interpretability, cross-validation.</li>
+<li><strong>Omics &amp; Computational Biology:</strong> Metagenomics, metatranscriptomics, transcriptomics, metabolomics, glycoproteomics, NMR lipidomics, biomarker discovery.</li>
+<li><strong>Clinical &amp; Translational Data:</strong> RCT design, electronic medical records (EMR), clinical trial data, power analysis, endpoint selection.</li>
+<li><strong>Statistics:</strong> Multivariable regression, longitudinal, time-to-event, and mediation analysis, bootstrap/permutation tests.</li>
+<li><strong>Programming &amp; Computing:</strong> Python, R, Bash, Linux, HPC, GPU computing, Snakemake, Git, Shiny.</li>
 </ul>
 </section>
 <section id="publications">
@@ -82,41 +82,38 @@
 </section>
 <section id="research">
 <h2>Research Experience</h2>
-<h3>AI-Driven Food Informatics and Dietary Data Modeling</h3>
-<p class="meta">Nov 2025 – Present</p>
+<h3>Gut Microbial Enzymes: Protein Language Models and ML for Disease Prediction</h3>
+<p class="meta">Sep 2026 – Present</p>
 <ul>
-<li>Develop hybrid information retrieval workflows integrating BM25, transformer-based embeddings (MiniLM) for cross-database food entity matching.</li>
-<li>Develop LLM-based dietary data extraction and constraint-based inverse models for estimating food ingredient composition from nutrition labels and ingredient lists.</li>
-<li>Integrate multiple food composition databases to quantify microbiome-relevant dietary substrates and lead human-in-the-loop pipeline evaluation.</li>
+<li>Searched 9,634 public gut metagenomes (InvestiGUT, DIAMOND BLASTp) for 11 experimentally validated β-glucuronidases (GUS), harmonizing multi-study metadata into 6,559 deduplicated individuals.</li>
+<li>Benchmarked logistic regression and random forest configurations for disease prediction in 5,243 individuals using nested CV, study-held-out validation, bootstrap, and permutation tests.</li>
+<li>Built random forest IBD classifiers on 320 samples (HMP2, PRISM) with within-fold Boruta selection; GUS clusters reached a cross-validated AUROC of 0.813 vs. 0.694 for a clinical baseline.</li>
+<li>Integrated metagenomic and metabolomic profiles from 594 samples, identifying 489 robust enzyme–metabolite associations via covariate-adjusted modeling.</li>
+<li>Built a GPU-accelerated inference pipeline for ESM-2 (650M) with dynamic batching, extracting residue- and functional-region-level embeddings for 5,409 microbial proteins.</li>
 </ul>
 <h3>Sequencing Depth Benchmarking for Metagenomic and Metatranscriptomic Profiling</h3>
 <p class="meta">Nov 2025 – Present</p>
 <ul>
-<li>Designed a benchmarking framework comprising 571 sequencing datasets (16 full-depth datasets and their downsampled counterparts) across seven sequencing depths and five random seeds.</li>
-<li>Compared de novo assembly, reference catalog-based mapping, and read-based functional profiling to quantify information loss, functional detection sensitivity, abundance estimation bias, and reproducibility.</li>
-<li>Evaluate sequencing depth effects on individualized longitudinal microbial responses and microbiome–host metabolic associations.</li>
+<li>Designed a benchmarking framework on paired metagenomic and metatranscriptomic data, generating 571 datasets across sequencing depths.</li>
+<li>Implemented and compared three functional profiling strategies: de novo assembly, reference catalog-based mapping, and read-based profiling.</li>
+<li>Quantified depth-dependent information loss, detection sensitivity, abundance bias, and reproducibility to inform cost–quality trade-offs in study design.</li>
+<li>Assessed preservation of individualized longitudinal microbial responses and microbiome–host metabolic associations across depths and strategies.</li>
 </ul>
-<h3>Goji Berry Supplementation and Retinal Health Clinical Trial</h3>
+<h3>Gut Microbiome and Retinal Health: Translational Animal Model and Clinical Trial</h3>
 <p class="meta">Sep 2023 – Present</p>
 <ul>
-<li>Co-design a six-month randomized controlled trial (target N = 60), including statistical power analysis, clinical endpoint selection, and multimodal data acquisition.</li>
-<li>Perform clinical data mining and target cohort identification using electronic medical records (EMRs).</li>
-<li>Developed a custom web application for clinical trial management and a macOS application for dietary data review and validation.</li>
-<li>Conduct interim statistical analyses and coordinate the integration of dietary, clinical, retinal imaging, and multi-omics data to investigate diet-microbiome-host interactions.</li>
-</ul>
-<h3>Diet and Gut Microbiome in a Primate Model of AMD</h3>
-<p class="meta">Sep 2024 – Sep 2025</p>
-<ul>
-<li>Implemented an end-to-end metagenomic profiling workflow for 30 rhesus macaques, including quality control, host read removal, taxonomic and functional profiling.</li>
-<li>Curated disease-relevant microbial genes and metabolic pathways and characterized differential taxonomic and functional profiles across dietary and disease groups.</li>
-<li>Integrated metagenomic, plasma lipid, and retinal imaging data to investigate host-microbiome associations.</li>
+<li>Built an end-to-end metagenomic workflow for a rhesus macaque model of age-related macular degeneration (AMD; n = 30), identifying differentially abundant microbes and disease-relevant pathways.</li>
+<li>Co-designed a six-month randomized controlled trial in older adults at risk for AMD (target N = 60), including statistical power analysis, clinical endpoint selection, and multimodal data acquisition.</li>
+<li>Identified eligible participants by screening electronic medical records (EMRs) against study criteria.</li>
+<li>Developed LLM-based dietary data extraction and constraint-based models to estimate ingredient composition and microbiome-relevant dietary compounds.</li>
+<li>Conducted interim analyses integrating dietary, clinical, retinal imaging, and multi-omics data.</li>
 </ul>
 <h3>Machine Learning-Based Alzheimer’s Disease Prediction and Biomarker Discovery</h3>
 <p class="meta">Sep 2023 – Jun 2024</p>
 <ul>
-<li>Benchmarked five ML classifiers (RF, GBM, SVM, KNN, and GLM) using serum glycoproteomic data, achieving 81.6% accuracy and an F1-score of 0.829.</li>
-<li>Implemented biologically informed feature selection strategies to evaluate the predictive contribution of glycosylation patterns.</li>
-<li>Applied feature importance analysis to identify 33 additional candidate glycopeptide biomarkers for Alzheimer&#x27;s disease.</li>
+<li>Benchmarked five ML classifiers (RF, GBM, SVM, KNN, GLM) on serum glycoproteomic data, achieving 81.6% accuracy and 0.829 F1-score.</li>
+<li>Applied biologically informed feature selection to quantify the predictive value of glycosylation patterns.</li>
+<li>Used feature importance analysis to nominate 33 additional candidate glycopeptide biomarkers.</li>
 </ul>
 </section>
 <section id="awards">
@@ -128,7 +125,6 @@
 <li>Schneeman Research Award, UC Davis (2026)</li>
 <li>Campbell Research and Travel Award, UC Davis (2025)</li>
 <li>M.Sc. Full Scholarship, Zhejiang University (2020–2023)</li>
-<li>Excellent Undergraduate Award, Nanjing Agricultural University (2020)</li>
 </ul>
 </section>
 <section id="teaching">
